@@ -1,0 +1,194 @@
+[
+  {
+    "name": "Rendang",
+    "origin": "Sumatera Barat",
+    "category": "makanan_berat",
+    "text": "Rendang adalah olahan daging sapi khas Minangkabau yang dimasak perlahan bersama santan dan rempah seperti serai, lengkuas, dan cabai hingga bumbu meresap dan mengering."
+  },
+  {
+    "name": "Soto Lamongan",
+    "origin": "Jawa Timur",
+    "category": "makanan_berat",
+    "text": "Soto Lamongan merupakan sup ayam berkuah kuning bening yang gurih, disajikan bersama soun, kol, telur rebus, dan taburan bubuk koya udang yang renyah."
+  },
+  {
+    "name": "Rawon",
+    "origin": "Jawa Timur",
+    "category": "makanan_berat",
+    "text": "Rawon adalah sup daging sapi khas Jawa Timur dengan kuah hitam pekat dari buah kluwek, biasanya disantap bersama nasi hangat, tauge pendek, dan telur asin."
+  },
+  {
+    "name": "Gudeg",
+    "origin": "Yogyakarta",
+    "category": "makanan_berat",
+    "text": "Gudeg adalah hidangan nangka muda khas Yogyakarta yang direbus berjam-jam dengan gula aren dan santan sehingga rasanya manis legit, disajikan bersama krecek dan opor ayam."
+  },
+  {
+    "name": "Pempek",
+    "origin": "Sumatera Selatan",
+    "category": "makanan_berat",
+    "text": "Pempek adalah makanan olahan daging ikan tenggiri dan tepung sagu khas Palembang yang digoreng kenyal lalu disiram kuah cuko asam manis pedas."
+  },
+  {
+    "name": "Sate Madura",
+    "origin": "Jawa Timur",
+    "category": "makanan_berat",
+    "text": "Sate Madura berupa potongan daging ayam atau kambing yang ditusuk dan dibakar di atas bara arang, kemudian disajikan dengan siraman bumbu kacang kental, kecap manis, dan irisan bawang merah."
+  },
+  {
+    "name": "Nasi Liwet Solo",
+    "origin": "Jawa Tengah",
+    "category": "makanan_berat",
+    "text": "Nasi Liwet Solo adalah nasi gurih yang dimasak menggunakan santan, daun salam, dan serai, disajikan bersama sayur labu siam, suwiran ayam opor, dan areh santan kental."
+  },
+  {
+    "name": "Coto Makassar",
+    "origin": "Sulawesi Selatan",
+    "category": "makanan_berat",
+    "text": "Coto Makassar merupakan hidangan berkuah kental dari rebusan daging dan jeroan sapi yang dibumbui kacang tanah sangrai serta rempah aromatik, biasa dimakan bersama ketupat buras."
+  },
+  {
+    "name": "Klepon",
+    "origin": "Jawa",
+    "category": "jajanan",
+    "text": "Klepon adalah jajanan pasar berbentuk bola kecil berwarna hijau dari tepung ketan berisi gula merah cair yang pecah di mulut, lalu dibalut parutan kelapa segar."
+  },
+  {
+    "name": "Martabak Manis",
+    "origin": "Bangka Belitung",
+    "category": "jajanan",
+    "text": "Martabak Manis atau terang bulan adalah kue panggang tebal berpori dengan tekstur empuk yang diberi olesan mentega serta aneka topping seperti cokelat meses, keju parut, dan kacang."
+  },
+  {
+    "name": "Pisang Goreng",
+    "origin": "Nusantara",
+    "category": "jajanan",
+    "text": "Pisang Goreng adalah camilan tradisional berupa potongan pisang kepok atau tanduk yang dicelupkan ke adonan tepung lalu digoreng hingga renyah keemasan di luar dan lembut di dalam."
+  },
+  {
+    "name": "Onde-onde",
+    "origin": "Jawa Timur",
+    "category": "jajanan",
+    "text": "Onde-onde adalah kue goreng berbentuk bulat dari tepung ketan yang bagian luarnya penuh taburan biji wijen dan di dalamnya berisi pasta kacang hijau manis."
+  },
+  {
+    "name": "Serabi Solo",
+    "origin": "Jawa Tengah",
+    "category": "jajanan",
+    "text": "Serabi Solo adalah jajanan tradisional dari tepung beras dan santan yang dipanggang di wajan tanah liat kecil sehingga pinggirannya tipis garing sementara tengahnya lembut gurih."
+  },
+  {
+    "name": "Lemper Ayam",
+    "origin": "Jawa",
+    "category": "jajanan",
+    "text": "Lemper Ayam merupakan camilan gurih dari beras ketan kukus bersantan yang diisi suwiran daging ayam berbumbu lalu dibungkus rapi menggunakan daun pisang."
+  },
+  {
+    "name": "Risoles Mayo",
+    "origin": "Nusantara",
+    "category": "jajanan",
+    "text": "Risoles Mayo adalah gorengan berkulit dadar tipis berlapis tepung panir renyah yang berisi daging asap, potongan telur rebus, keju, dan saus mayones lembut."
+  },
+  {
+    "name": "Kue Lumpur",
+    "origin": "Jawa",
+    "category": "jajanan",
+    "text": "Kue Lumpur adalah kue basah bertekstur sangat lembut dari campuran kentang tumbuk, santan, tepung terigu, dan telur dengan hiasan kismis manis di bagian atasnya."
+  },
+  {
+    "name": "Es Cendol Dawet",
+    "origin": "Jawa",
+    "category": "minuman",
+    "text": "Es Cendol Dawet adalah minuman dingin menyegarkan berisi buliran kenyal tepung beras pandan hijau yang disiram santan gurih, sirup gula merah cair, dan es batu."
+  },
+  {
+    "name": "Wedang Jahe",
+    "origin": "Jawa Tengah",
+    "category": "minuman",
+    "text": "Wedang Jahe adalah minuman tradisional hangat berbahan dasar jahe bakar yang direbus bersama gula merah dan serai, cocok diminum saat malam hari atau cuaca hujan untuk menghangatkan tubuh."
+  },
+  {
+    "name": "Bajigur",
+    "origin": "Jawa Barat",
+    "category": "minuman",
+    "text": "Bajigur merupakan minuman hangat khas Sunda yang terbuat dari campuran santan, gula aren, sedikit jahe, dan aroma pandan sehingga terasa manis gurih menenangkan."
+  },
+  {
+    "name": "Es Teler",
+    "origin": "Jawa Tengah",
+    "category": "minuman",
+    "text": "Es Teler adalah es buah segar berisi potongan alpukat lembut, daging kelapa muda, dan nangka harum yang disiram susu kental manis serta es serut."
+  },
+  {
+    "name": "Bandrek",
+    "origin": "Jawa Barat",
+    "category": "minuman",
+    "text": "Bandrek adalah minuman rempah panas khas pegunungan Sunda yang diracik dari jahe, gula merah, kayu manis, cengkih, dan daun pandan untuk membantu meredakan masuk angin."
+  },
+  {
+    "name": "Teh Talua",
+    "origin": "Sumatera Barat",
+    "category": "minuman",
+    "text": "Teh Talua adalah minuman khas Minang berupa campuran kuning telur bebek atau ayam kampung yang dikocok hingga berbusa lalu diseduh dengan teh hitam panas, gula, dan perasan jeruk nipis."
+  },
+  {
+    "name": "Es Doger",
+    "origin": "Jawa Barat",
+    "category": "minuman",
+    "text": "Es Doger adalah minuman dingin berwarna merah muda berbahan es serut santan manis yang dilengkapi tape singkong, ketan hitam, pacar cina, dan potongan roti."
+  },
+  {
+    "name": "Bir Pletok",
+    "origin": "DKI Jakarta",
+    "category": "minuman",
+    "text": "Bir Pletok adalah minuman herbal tradisional Betawi tanpa alkohol yang berwarna merah cerah dari kayu secang serta diperkaya aroma jahe, kapulaga, serai, dan pala."
+  },
+  {
+    "name": "Sambal Matah",
+    "origin": "Bali",
+    "category": "sambal",
+    "text": "Sambal Matah adalah sambal mentah khas Bali yang dibuat dari irisan tipis bawang merah, cabai rawit, serai, daun jeruk, dan terasi bakar lalu disiram minyak kelapa hangat serta perasan jeruk limau."
+  },
+  {
+    "name": "Sambal Terasi",
+    "origin": "Jawa",
+    "category": "sambal",
+    "text": "Sambal Terasi adalah sambal ulek klasik dari cabai merah, cabai rawit, tomat, bawang, dan terasi udang fermentasi yang aromanya tajam serta gurih untuk teman lalapan."
+  },
+  {
+    "name": "Sambal Ijo Padang",
+    "origin": "Sumatera Barat",
+    "category": "sambal",
+    "text": "Sambal Ijo Padang terbuat dari cabai hijau besar, tomat hijau, dan bawang merah yang dikukus lalu ditumbuk kasar dan ditumis sebentar sehingga rasanya pedas ringan dan tidak terlalu menyengat."
+  },
+  {
+    "name": "Sambal Roa",
+    "origin": "Sulawesi Utara",
+    "category": "sambal",
+    "text": "Sambal Roa adalah sambal khas Manado yang memadukan daging ikan roa asap suwir halus dengan cabai rawit, bawang, dan tomat yang dimasak hingga berminyak dan awet disimpan."
+  },
+  {
+    "name": "Sambal Bawang",
+    "origin": "Jawa Timur",
+    "category": "sambal",
+    "text": "Sambal Bawang dibuat secara sederhana dari cabai rawit merah dan bawang putih ulek kasar yang langsung disiram minyak goreng panas, menghasilkan rasa pedas tajam yang cocok untuk ayam geprek."
+  },
+  {
+    "name": "Sambal Dabu-dabu",
+    "origin": "Sulawesi Utara",
+    "category": "sambal",
+    "text": "Sambal Dabu-dabu adalah sambal segar khas Manado berisi potongan dadu tomat merah, cabai rawit, bawang merah, dan daun kemangi yang diberi perasan jeruk nipis untuk menemani ikan bakar."
+  },
+  {
+    "name": "Sambal Kacang",
+    "origin": "Nusantara",
+    "category": "sambal",
+    "text": "Sambal Kacang adalah saus pendamping kental berbahan kacang tanah goreng yang dihaluskan bersama cabai, bawang putih, gula merah, dan asam jawa untuk hidangan seperti gado-gado atau pecel."
+  },
+  {
+    "name": "Sambal Andaliman",
+    "origin": "Sumatera Utara",
+    "category": "sambal",
+    "text": "Sambal Andaliman adalah sambal khas Batak yang memakai merica andaliman sehingga memberikan sensasi pedas segar seperti jeruk yang membuat lidah sedikit bergetar atau kelu."
+  }
+]
